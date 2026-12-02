@@ -1,6 +1,6 @@
 {
   "source": "Hardcoded historical data + public pricing pages",
-  "fetched_at": "2026-11-30T18:46:05.978077Z",
+  "fetched_at": "2026-12-02T01:43:15.127332Z",
   "pricing_history": [
     {
       "date": "2020-06-11",
@@ -587,8 +587,8 @@
   "summary": {
     "total_data_points": 32,
     "providers": [
-      "Anthropic",
       "OpenAI",
+      "Anthropic",
       "Google"
     ],
     "date_range": "2020-06-11 to 2025-04-16",
