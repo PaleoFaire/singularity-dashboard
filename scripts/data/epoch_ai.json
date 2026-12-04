@@ -5,7 +5,7 @@
     "https://epoch.ai/data/generated/frontier_ai_models.csv",
     "https://epoch.ai/data/ai_companies_revenue_reports.csv"
   ],
-  "fetched_at": "2026-12-03T06:39:36.752672Z",
+  "fetched_at": "2026-12-04T14:31:12.048391Z",
   "notable_models": [
     {
       "name": "Theseus",
@@ -4248,6 +4248,14 @@
       "organization": "LG AI Research"
     },
     {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "year": 2026,
+      "date": "2026-10-17",
+      "training_flop": 4.32e+24,
+      "training_flop_log10": 24.64,
+      "organization": "DeepSeek"
+    },
+    {
       "name": "DeepSeek V4.1 Flash",
       "year": 2026,
       "date": "2026-09-09",
@@ -4379,7 +4387,7 @@
   "frontier_models": [],
   "revenue": [],
   "summary": {
-    "total_notable_models": 546,
+    "total_notable_models": 547,
     "total_frontier_models": 0,
     "frontier_compute_by_year": [
       {

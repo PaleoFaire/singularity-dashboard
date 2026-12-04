@@ -3,11 +3,11 @@
    20 Technologies Bending Toward Vertical
    Rational Optimist Society © 2026
 
-   LAST UPDATED: 2026-12-03 (manual baseline)
+   LAST UPDATED: 2026-12-04 (manual baseline)
    AUTO-UPDATE: scripts/update_data.py refreshes automatable fields
    ═══════════════════════════════════════════════════════════ */
 
-const LAST_UPDATED = "2026-12-03";
+const LAST_UPDATED = "2026-12-04";
 
 const TECHNOLOGIES = [
 
@@ -117,7 +117,7 @@ const TECHNOLOGIES = [
     frequency: "Monthly",
     automated: true,
     script: "fetch_ai_pricing.py",
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "Inference cost measures how much it costs to generate AI responses. In 2020, frontier-quality inference cost ~$60 per million tokens (GPT-3 Davinci). By February 2026, equivalent capability costs $0.15/M tokens — a 400x decline. Budget models run at fractions of a penny. This is arguably the most important price curve in the global economy right now.",
@@ -400,7 +400,7 @@ const TECHNOLOGIES = [
     frequency: "Quarterly",
     automated: true,
     script: "fetch_sec_capex.py",
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "The physical scale of AI infrastructure is unprecedented. The largest datacenter campuses under construction now draw 500-700+ MW of power — enough to power a city of 400,000+ people. Amazon ($125B), Alphabet ($91B), Meta ($66-72B), and Microsoft ($80B+) are each spending massive sums on AI infrastructure in 2025. xAI's Memphis Supercluster houses 100,000+ H100 GPUs. Plans for gigawatt-scale (1,000+ MW) campuses are actively being developed, requiring dedicated power plants — often nuclear.",
@@ -471,7 +471,7 @@ const TECHNOLOGIES = [
     frequency: "Annual",
     automated: true,
     script: "fetch_transistors.py",
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "Intel's 4004 (1971) had 2,300 transistors. Apple's M4 Ultra (2025) has over 100 billion. That's a 43-million-fold increase. The cost per transistor has fallen from ~$1 to less than a billionth of a cent. This is the most sustained exponential in human history — 50+ years of Moore's Law and its successors. Even as traditional transistor scaling slows, 3D chip stacking (TSMC's SoIC), chiplets, and advanced packaging keep the trajectory going.",
@@ -617,7 +617,7 @@ const TECHNOLOGIES = [
     frequency: "Annual",
     automated: true,
     script: "fetch_solar_energy.py",
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "Solar PV module costs have fallen from $76/watt in 1977 to ~$0.14/watt in 2026 — a decline of more than 99.8%. This follows Swanson's Law: every doubling of cumulative production reduces price by ~20-25%. Global solar installations hit over 500 GW in 2024 alone — more than all nuclear power ever built, in a single year.",
@@ -688,7 +688,7 @@ const TECHNOLOGIES = [
     frequency: "Annual",
     automated: true,
     script: "fetch_solar_energy.py",
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "Annual solar PV installations have gone from 0.3 GW in 2000 to over 500 GW in 2024 — a 1,600x increase. China alone added 278 GW in 2024. Total global cumulative solar capacity now exceeds 1,866 GW, representing 42% of all renewable energy capacity. The deployment curve is classic S-curve acceleration — the steep part of the S is happening right now.",
@@ -973,7 +973,7 @@ const TECHNOLOGIES = [
     type: "excel",
     frequency: "Historical (stale since 2022)",
     automated: false,
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "The cost to sequence a complete human genome dropped from $100 million (Human Genome Project, 2001) to $100 in February 2026. This decline — the Carlson Curve — outpaced Moore's Law by 10x. The first genome took 13 years and $3 billion. Today: hours and less than a nice dinner.",
@@ -1242,13 +1242,13 @@ const TECHNOLOGIES = [
   metric: "Active Satellites in Orbit",
   startValue: "2,200",
   startYear: 2019,
-  currentValue: "17,589",
+  currentValue: "17,593",
   currentYear: 2026,
   targetValue: "100,000+",
   targetLabel: "Orbital Infrastructure Era",
   progressPercent: 48,
 
-  keyMetric: { label: "Active Satellites", value: "17,589", change: "71,513 total objects tracked" },
+  keyMetric: { label: "Active Satellites", value: "17,593", change: "71,518 total objects tracked" },
   acceleration: 5,
   accelerationLabel: "Going Vertical",
   sparkline: [0.0, 0.9, 2.1, 3.0, 5.1, 11.1, 21.4, 35.1, 50.4, 76.8, 100.0],
@@ -1260,7 +1260,7 @@ const TECHNOLOGIES = [
     frequency: "Daily (CelesTrak) / Quarterly (UCS)",
     automated: true,
     script: "fetch_satellites.py",
-    lastPull: "2026-12-03"
+    lastPull: "2026-12-04"
   },
 
   whatItIs: "Active satellites in orbit exploded from ~2,200 (2019) to 13,000+ (2026). In 2024 alone, 2,800+ satellites were launched — more than the entire 20th century. Starlink dominates with 7,000+ satellites. This is the early phase of building an orbital infrastructure layer around Earth.",
@@ -1445,7 +1445,7 @@ const TECHNOLOGIES = [
 
 
 // ═══════════════════════════════════════════════════════════
-// LIVE_DATA — Raw API data for charts (auto-generated 2026-12-03)
+// LIVE_DATA — Raw API data for charts (auto-generated 2026-12-04)
 // Do not edit manually — regenerated by update_data.py
 // ═══════════════════════════════════════════════════════════
 const LIVE_DATA = {
@@ -1627,119 +1627,119 @@ const LIVE_DATA = {
     },
     {
       "year": 1998,
-      "cumulative_active": 77
+      "cumulative_active": 79
     },
     {
       "year": 1999,
-      "cumulative_active": 84
+      "cumulative_active": 86
     },
     {
       "year": 2000,
-      "cumulative_active": 94
+      "cumulative_active": 96
     },
     {
       "year": 2001,
-      "cumulative_active": 106
+      "cumulative_active": 108
     },
     {
       "year": 2002,
-      "cumulative_active": 119
+      "cumulative_active": 121
     },
     {
       "year": 2003,
-      "cumulative_active": 146
+      "cumulative_active": 148
     },
     {
       "year": 2004,
-      "cumulative_active": 169
+      "cumulative_active": 171
     },
     {
       "year": 2005,
-      "cumulative_active": 191
+      "cumulative_active": 193
     },
     {
       "year": 2006,
-      "cumulative_active": 212
+      "cumulative_active": 214
     },
     {
       "year": 2007,
-      "cumulative_active": 253
+      "cumulative_active": 255
     },
     {
       "year": 2008,
-      "cumulative_active": 297
+      "cumulative_active": 299
     },
     {
       "year": 2009,
-      "cumulative_active": 355
+      "cumulative_active": 357
     },
     {
       "year": 2010,
-      "cumulative_active": 417
+      "cumulative_active": 419
     },
     {
       "year": 2011,
-      "cumulative_active": 483
+      "cumulative_active": 485
     },
     {
       "year": 2012,
-      "cumulative_active": 546
+      "cumulative_active": 548
     },
     {
       "year": 2013,
-      "cumulative_active": 645
+      "cumulative_active": 647
     },
     {
       "year": 2014,
-      "cumulative_active": 764
+      "cumulative_active": 766
     },
     {
       "year": 2015,
-      "cumulative_active": 870
+      "cumulative_active": 872
     },
     {
       "year": 2016,
-      "cumulative_active": 958
+      "cumulative_active": 960
     },
     {
       "year": 2017,
-      "cumulative_active": 1104
+      "cumulative_active": 1106
     },
     {
       "year": 2018,
-      "cumulative_active": 1314
+      "cumulative_active": 1316
     },
     {
       "year": 2019,
-      "cumulative_active": 1459
+      "cumulative_active": 1461
     },
     {
       "year": 2020,
-      "cumulative_active": 1804
+      "cumulative_active": 1806
     },
     {
       "year": 2021,
-      "cumulative_active": 2796
+      "cumulative_active": 2798
     },
     {
       "year": 2022,
-      "cumulative_active": 4523
+      "cumulative_active": 4524
     },
     {
       "year": 2023,
-      "cumulative_active": 6798
+      "cumulative_active": 6799
     },
     {
       "year": 2024,
-      "cumulative_active": 9346
+      "cumulative_active": 9347
     },
     {
       "year": 2025,
-      "cumulative_active": 13738
+      "cumulative_active": 13739
     },
     {
       "year": 2026,
-      "cumulative_active": 17589
+      "cumulative_active": 17593
     }
   ],
   "satelliteLaunches": [
@@ -1849,7 +1849,7 @@ const LIVE_DATA = {
     },
     {
       "year": 2026,
-      "count": 4124
+      "count": 4127
     }
   ],
   "solarElectricityTWh": [
