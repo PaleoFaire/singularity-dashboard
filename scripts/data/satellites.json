@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-08T17:54:23.457766Z",
+  "fetched_at": "2026-12-09T20:16:33.722950Z",
   "celestrak": {
     "source": "CelesTrak SATCAT",
-    "total_objects": 71523,
-    "active_satellites": 17587,
+    "total_objects": 71540,
+    "active_satellites": 17592,
     "launches_by_year": [
       {
         "year": 1957,
@@ -283,7 +283,7 @@
       },
       {
         "year": 2026,
-        "count": 4132
+        "count": 4149
       }
     ],
     "active_by_launch_year": [
@@ -465,36 +465,36 @@
       },
       {
         "year": 2020,
-        "count": 345
+        "count": 342
       },
       {
         "year": 2021,
-        "count": 987
+        "count": 984
       },
       {
         "year": 2022,
-        "count": 1724
+        "count": 1722
       },
       {
         "year": 2023,
-        "count": 2275
+        "count": 2273
       },
       {
         "year": 2024,
-        "count": 2545
+        "count": 2544
       },
       {
         "year": 2025,
-        "count": 4392
+        "count": 4391
       },
       {
         "year": 2026,
-        "count": 3858
+        "count": 3875
       }
     ],
     "by_object_type": {
-      "R/B": 6938,
-      "PAY": 28506,
+      "R/B": 6939,
+      "PAY": 28522,
       "DEB": 35961,
       "UNK": 118
     }
@@ -679,31 +679,31 @@
     },
     {
       "year": 2020,
-      "cumulative_active": 1806
+      "cumulative_active": 1803
     },
     {
       "year": 2021,
-      "cumulative_active": 2793
+      "cumulative_active": 2787
     },
     {
       "year": 2022,
-      "cumulative_active": 4517
+      "cumulative_active": 4509
     },
     {
       "year": 2023,
-      "cumulative_active": 6792
+      "cumulative_active": 6782
     },
     {
       "year": 2024,
-      "cumulative_active": 9337
+      "cumulative_active": 9326
     },
     {
       "year": 2025,
-      "cumulative_active": 13729
+      "cumulative_active": 13717
     },
     {
       "year": 2026,
-      "cumulative_active": 17587
+      "cumulative_active": 17592
     }
   ]
 }
