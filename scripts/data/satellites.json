@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-13T23:17:07.217872Z",
+  "fetched_at": "2026-12-15T01:01:52.228370Z",
   "celestrak": {
     "source": "CelesTrak SATCAT",
-    "total_objects": 71649,
-    "active_satellites": 17686,
+    "total_objects": 71656,
+    "active_satellites": 17687,
     "launches_by_year": [
       {
         "year": 1957,
@@ -283,7 +283,7 @@
       },
       {
         "year": 2026,
-        "count": 4258
+        "count": 4265
       }
     ],
     "active_by_launch_year": [
@@ -465,11 +465,11 @@
       },
       {
         "year": 2020,
-        "count": 341
+        "count": 340
       },
       {
         "year": 2021,
-        "count": 980
+        "count": 978
       },
       {
         "year": 2022,
@@ -489,14 +489,15 @@
       },
       {
         "year": 2026,
-        "count": 3982
+        "count": 3986
       }
     ],
     "by_object_type": {
-      "R/B": 6941,
-      "PAY": 28629,
+      "R/B": 6942,
+      "PAY": 28633,
       "DEB": 35961,
-      "UNK": 118
+      "UNK": 118,
+      "TBD": 2
     }
   },
   "ucs": {},
@@ -679,31 +680,31 @@
     },
     {
       "year": 2020,
-      "cumulative_active": 1798
+      "cumulative_active": 1797
     },
     {
       "year": 2021,
-      "cumulative_active": 2778
+      "cumulative_active": 2775
     },
     {
       "year": 2022,
-      "cumulative_active": 4500
+      "cumulative_active": 4497
     },
     {
       "year": 2023,
-      "cumulative_active": 6771
+      "cumulative_active": 6768
     },
     {
       "year": 2024,
-      "cumulative_active": 9313
+      "cumulative_active": 9310
     },
     {
       "year": 2025,
-      "cumulative_active": 13704
+      "cumulative_active": 13701
     },
     {
       "year": 2026,
-      "cumulative_active": 17686
+      "cumulative_active": 17687
     }
   ]
 }
