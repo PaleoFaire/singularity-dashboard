@@ -5,7 +5,7 @@
     "https://epoch.ai/data/generated/frontier_ai_models.csv",
     "https://epoch.ai/data/ai_companies_revenue_reports.csv"
   ],
-  "fetched_at": "2026-12-17T12:39:43.711648Z",
+  "fetched_at": "2026-12-18T12:15:42.265534Z",
   "notable_models": [
     {
       "name": "Theseus",
@@ -4192,6 +4192,14 @@
       "organization": "Thinking Machines"
     },
     {
+      "name": "Mistral 5 Nano Preview",
+      "year": 2026,
+      "date": "2026-12-17",
+      "training_flop": 8.44e+23,
+      "training_flop_log10": 23.93,
+      "organization": "Mistral AI,Nvidia"
+    },
+    {
       "name": "Solar Open2 250B",
       "year": 2026,
       "date": "2026-06-28",
@@ -4278,6 +4286,14 @@
       "training_flop": 4.32e+24,
       "training_flop_log10": 24.64,
       "organization": "Xiaomi Corp"
+    },
+    {
+      "name": "Mistral 5 Flash Preview",
+      "year": 2026,
+      "date": "2026-12-17",
+      "training_flop": 4.34e+24,
+      "training_flop_log10": 24.64,
+      "organization": "Mistral AI,Nvidia"
     },
     {
       "name": "Ripple-65B Preview",
@@ -4395,7 +4411,7 @@
   "frontier_models": [],
   "revenue": [],
   "summary": {
-    "total_notable_models": 548,
+    "total_notable_models": 550,
     "total_frontier_models": 0,
     "frontier_compute_by_year": [
       {

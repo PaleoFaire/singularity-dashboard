@@ -1,7 +1,7 @@
 {
   "source": "SEC EDGAR XBRL API",
   "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
-  "fetched_at": "2026-12-17T12:39:49.783373Z",
+  "fetched_at": "2026-12-18T12:15:45.162153Z",
   "companies": {
     "Microsoft": {
       "cik": "0000789019",
