@@ -3,7 +3,7 @@
   "urls": [
     "https://raw.githubusercontent.com/karlrupp/microprocessor-trend-data/master/50yrs/transistors.dat"
   ],
-  "fetched_at": "2026-12-22T13:43:07.461963Z",
+  "fetched_at": "2026-12-23T13:23:44.785033Z",
   "transistors": [
     {
       "year": 1971.9,
