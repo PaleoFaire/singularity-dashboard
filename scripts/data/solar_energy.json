@@ -3,7 +3,7 @@
   "urls": [
     "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv"
   ],
-  "fetched_at": "2026-12-24T13:30:37.914407Z",
+  "fetched_at": "2026-12-25T13:21:07.786677Z",
   "solar_capacity_gw": [],
   "solar_share_energy": [
     {
