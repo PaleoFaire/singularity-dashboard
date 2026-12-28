@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-27T14:55:26.523401Z",
+  "fetched_at": "2026-12-28T15:56:09.292395Z",
   "celestrak": {
     "source": "CelesTrak SATCAT",
-    "total_objects": 71768,
-    "active_satellites": 17748,
+    "total_objects": 71780,
+    "active_satellites": 17757,
     "launches_by_year": [
       {
         "year": 1957,
@@ -283,7 +283,7 @@
       },
       {
         "year": 2026,
-        "count": 4369
+        "count": 4381
       }
     ],
     "active_by_launch_year": [
@@ -417,7 +417,7 @@
       },
       {
         "year": 2008,
-        "count": 44
+        "count": 43
       },
       {
         "year": 2009,
@@ -465,11 +465,11 @@
       },
       {
         "year": 2020,
-        "count": 334
+        "count": 333
       },
       {
         "year": 2021,
-        "count": 973
+        "count": 972
       },
       {
         "year": 2022,
@@ -489,14 +489,14 @@
       },
       {
         "year": 2026,
-        "count": 4080
+        "count": 4092
       }
     ],
     "by_object_type": {
-      "R/B": 6950,
-      "PAY": 28729,
+      "R/B": 6952,
+      "PAY": 28741,
       "DEB": 35969,
-      "UNK": 120
+      "UNK": 118
     }
   },
   "ucs": {},
@@ -631,79 +631,79 @@
     },
     {
       "year": 2008,
-      "cumulative_active": 296
+      "cumulative_active": 295
     },
     {
       "year": 2009,
-      "cumulative_active": 354
+      "cumulative_active": 353
     },
     {
       "year": 2010,
-      "cumulative_active": 416
+      "cumulative_active": 415
     },
     {
       "year": 2011,
-      "cumulative_active": 480
+      "cumulative_active": 479
     },
     {
       "year": 2012,
-      "cumulative_active": 543
+      "cumulative_active": 542
     },
     {
       "year": 2013,
-      "cumulative_active": 642
+      "cumulative_active": 641
     },
     {
       "year": 2014,
-      "cumulative_active": 761
+      "cumulative_active": 760
     },
     {
       "year": 2015,
-      "cumulative_active": 867
+      "cumulative_active": 866
     },
     {
       "year": 2016,
-      "cumulative_active": 954
+      "cumulative_active": 953
     },
     {
       "year": 2017,
-      "cumulative_active": 1100
+      "cumulative_active": 1099
     },
     {
       "year": 2018,
-      "cumulative_active": 1310
+      "cumulative_active": 1309
     },
     {
       "year": 2019,
-      "cumulative_active": 1454
+      "cumulative_active": 1453
     },
     {
       "year": 2020,
-      "cumulative_active": 1788
+      "cumulative_active": 1786
     },
     {
       "year": 2021,
-      "cumulative_active": 2761
+      "cumulative_active": 2758
     },
     {
       "year": 2022,
-      "cumulative_active": 4479
+      "cumulative_active": 4476
     },
     {
       "year": 2023,
-      "cumulative_active": 6745
+      "cumulative_active": 6742
     },
     {
       "year": 2024,
-      "cumulative_active": 9282
+      "cumulative_active": 9279
     },
     {
       "year": 2025,
-      "cumulative_active": 13668
+      "cumulative_active": 13665
     },
     {
       "year": 2026,
-      "cumulative_active": 17748
+      "cumulative_active": 17757
     }
   ]
 }
