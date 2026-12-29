@@ -5,7 +5,7 @@
     "https://epoch.ai/data/generated/frontier_ai_models.csv",
     "https://epoch.ai/data/ai_companies_revenue_reports.csv"
   ],
-  "fetched_at": "2026-12-28T15:56:08.692487Z",
+  "fetched_at": "2026-12-29T14:45:19.306390Z",
   "notable_models": [
     {
       "name": "Theseus",
@@ -4147,24 +4147,24 @@
       "name": "Grok 3",
       "year": 2025,
       "date": "2025-02-17",
-      "training_flop": 3.5e+26,
-      "training_flop_log10": 26.54,
+      "training_flop": 2.3e+26,
+      "training_flop_log10": 26.36,
       "organization": "xAI"
     },
     {
       "name": "GPT-4.5",
       "year": 2025,
       "date": "2025-02-27",
-      "training_flop": 3.8e+26,
-      "training_flop_log10": 26.58,
+      "training_flop": 2.5e+26,
+      "training_flop_log10": 26.4,
       "organization": "OpenAI"
     },
     {
       "name": "Grok 4",
       "year": 2025,
       "date": "2025-07-09",
-      "training_flop": 5.0000000000001e+26,
-      "training_flop_log10": 26.7,
+      "training_flop": 3.00001e+26,
+      "training_flop_log10": 26.48,
       "organization": "xAI"
     },
     {
@@ -4182,14 +4182,6 @@
       "training_flop": 2.0725198384e+23,
       "training_flop_log10": 23.32,
       "organization": "Google DeepMind,Google Research"
-    },
-    {
-      "name": "Inkling 2 Small",
-      "year": 2026,
-      "date": "2026-11-05",
-      "training_flop": 2.13418e+23,
-      "training_flop_log10": 23.33,
-      "organization": "Thinking Machines"
     },
     {
       "name": "Mistral 5 Nano Preview",
@@ -4214,6 +4206,14 @@
       "training_flop": 1.1e+24,
       "training_flop_log10": 24.04,
       "organization": "Motif Technologies"
+    },
+    {
+      "name": "Inkling 2 Small",
+      "year": 2026,
+      "date": "2026-11-05",
+      "training_flop": 1.280508e+24,
+      "training_flop_log10": 24.11,
+      "organization": "Thinking Machines"
     },
     {
       "name": "A.X K2",
@@ -4661,8 +4661,8 @@
       },
       {
         "year": 2025,
-        "max_flop": 5.0000000000001e+26,
-        "max_flop_log10": 26.7
+        "max_flop": 3.00001e+26,
+        "max_flop_log10": 26.48
       },
       {
         "year": 2026,

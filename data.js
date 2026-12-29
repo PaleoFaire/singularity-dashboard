@@ -3,11 +3,11 @@
    20 Technologies Bending Toward Vertical
    Rational Optimist Society © 2026
 
-   LAST UPDATED: 2026-12-28 (manual baseline)
+   LAST UPDATED: 2026-12-29 (manual baseline)
    AUTO-UPDATE: scripts/update_data.py refreshes automatable fields
    ═══════════════════════════════════════════════════════════ */
 
-const LAST_UPDATED = "2026-12-28";
+const LAST_UPDATED = "2026-12-29";
 
 const TECHNOLOGIES = [
 
@@ -117,7 +117,7 @@ const TECHNOLOGIES = [
     frequency: "Monthly",
     automated: true,
     script: "fetch_ai_pricing.py",
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "Inference cost measures how much it costs to generate AI responses. In 2020, frontier-quality inference cost ~$60 per million tokens (GPT-3 Davinci). By February 2026, equivalent capability costs $0.15/M tokens — a 400x decline. Budget models run at fractions of a penny. This is arguably the most important price curve in the global economy right now.",
@@ -400,7 +400,7 @@ const TECHNOLOGIES = [
     frequency: "Quarterly",
     automated: true,
     script: "fetch_sec_capex.py",
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "The physical scale of AI infrastructure is unprecedented. The largest datacenter campuses under construction now draw 500-700+ MW of power — enough to power a city of 400,000+ people. Amazon ($125B), Alphabet ($91B), Meta ($66-72B), and Microsoft ($80B+) are each spending massive sums on AI infrastructure in 2025. xAI's Memphis Supercluster houses 100,000+ H100 GPUs. Plans for gigawatt-scale (1,000+ MW) campuses are actively being developed, requiring dedicated power plants — often nuclear.",
@@ -471,7 +471,7 @@ const TECHNOLOGIES = [
     frequency: "Annual",
     automated: true,
     script: "fetch_transistors.py",
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "Intel's 4004 (1971) had 2,300 transistors. Apple's M4 Ultra (2025) has over 100 billion. That's a 43-million-fold increase. The cost per transistor has fallen from ~$1 to less than a billionth of a cent. This is the most sustained exponential in human history — 50+ years of Moore's Law and its successors. Even as traditional transistor scaling slows, 3D chip stacking (TSMC's SoIC), chiplets, and advanced packaging keep the trajectory going.",
@@ -617,7 +617,7 @@ const TECHNOLOGIES = [
     frequency: "Annual",
     automated: true,
     script: "fetch_solar_energy.py",
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "Solar PV module costs have fallen from $76/watt in 1977 to ~$0.14/watt in 2026 — a decline of more than 99.8%. This follows Swanson's Law: every doubling of cumulative production reduces price by ~20-25%. Global solar installations hit over 500 GW in 2024 alone — more than all nuclear power ever built, in a single year.",
@@ -688,7 +688,7 @@ const TECHNOLOGIES = [
     frequency: "Annual",
     automated: true,
     script: "fetch_solar_energy.py",
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "Annual solar PV installations have gone from 0.3 GW in 2000 to over 500 GW in 2024 — a 1,600x increase. China alone added 278 GW in 2024. Total global cumulative solar capacity now exceeds 1,866 GW, representing 42% of all renewable energy capacity. The deployment curve is classic S-curve acceleration — the steep part of the S is happening right now.",
@@ -973,7 +973,7 @@ const TECHNOLOGIES = [
     type: "excel",
     frequency: "Historical (stale since 2022)",
     automated: false,
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "The cost to sequence a complete human genome dropped from $100 million (Human Genome Project, 2001) to $100 in February 2026. This decline — the Carlson Curve — outpaced Moore's Law by 10x. The first genome took 13 years and $3 billion. Today: hours and less than a nice dinner.",
@@ -1242,16 +1242,16 @@ const TECHNOLOGIES = [
   metric: "Active Satellites in Orbit",
   startValue: "2,200",
   startYear: 2019,
-  currentValue: "17,757",
+  currentValue: "17,761",
   currentYear: 2026,
   targetValue: "100,000+",
   targetLabel: "Orbital Infrastructure Era",
   progressPercent: 48,
 
-  keyMetric: { label: "Active Satellites", value: "17,757", change: "71,780 total objects tracked" },
+  keyMetric: { label: "Active Satellites", value: "17,761", change: "71,793 total objects tracked" },
   acceleration: 5,
   accelerationLabel: "Going Vertical",
-  sparkline: [0.0, 0.9, 2.1, 3.0, 5.0, 10.7, 21.0, 34.5, 49.5, 75.6, 100.0],
+  sparkline: [0.0, 0.9, 2.1, 3.0, 5.0, 10.7, 20.9, 34.4, 49.5, 75.6, 100.0],
 
   dataSource: {
     name: "UCS Satellite Database + CelesTrak",
@@ -1260,7 +1260,7 @@ const TECHNOLOGIES = [
     frequency: "Daily (CelesTrak) / Quarterly (UCS)",
     automated: true,
     script: "fetch_satellites.py",
-    lastPull: "2026-12-28"
+    lastPull: "2026-12-29"
   },
 
   whatItIs: "Active satellites in orbit exploded from ~2,200 (2019) to 13,000+ (2026). In 2024 alone, 2,800+ satellites were launched — more than the entire 20th century. Starlink dominates with 7,000+ satellites. This is the early phase of building an orbital infrastructure layer around Earth.",
@@ -1445,7 +1445,7 @@ const TECHNOLOGIES = [
 
 
 // ═══════════════════════════════════════════════════════════
-// LIVE_DATA — Raw API data for charts (auto-generated 2026-12-28)
+// LIVE_DATA — Raw API data for charts (auto-generated 2026-12-29)
 // Do not edit manually — regenerated by update_data.py
 // ═══════════════════════════════════════════════════════════
 const LIVE_DATA = {
@@ -1527,8 +1527,8 @@ const LIVE_DATA = {
     },
     {
       "year": 2025,
-      "max_flop": 5.0000000000001e+26,
-      "max_flop_log10": 26.7
+      "max_flop": 3.00001e+26,
+      "max_flop_log10": 26.48
     },
     {
       "year": 2026,
@@ -1715,31 +1715,31 @@ const LIVE_DATA = {
     },
     {
       "year": 2020,
-      "cumulative_active": 1786
+      "cumulative_active": 1785
     },
     {
       "year": 2021,
-      "cumulative_active": 2758
+      "cumulative_active": 2757
     },
     {
       "year": 2022,
-      "cumulative_active": 4476
+      "cumulative_active": 4474
     },
     {
       "year": 2023,
-      "cumulative_active": 6742
+      "cumulative_active": 6740
     },
     {
       "year": 2024,
-      "cumulative_active": 9279
+      "cumulative_active": 9276
     },
     {
       "year": 2025,
-      "cumulative_active": 13665
+      "cumulative_active": 13661
     },
     {
       "year": 2026,
-      "cumulative_active": 17757
+      "cumulative_active": 17761
     }
   ],
   "satelliteLaunches": [
@@ -1849,7 +1849,7 @@ const LIVE_DATA = {
     },
     {
       "year": 2026,
-      "count": 4381
+      "count": 4391
     }
   ],
   "solarElectricityTWh": [
@@ -2735,6 +2735,412 @@ const LIVE_DATA = {
       "year": 2021.9,
       "transistor_count": 55000000.0,
       "transistor_count_log10": 7.74
+    }
+  ],
+  "clockFrequencyMHz": [
+    {
+      "year": 1971.9,
+      "value": 0.704135515486
+    },
+    {
+      "year": 1972.3,
+      "value": 0.509367521678
+    },
+    {
+      "year": 1974.3,
+      "value": 2.01691455473
+    },
+    {
+      "year": 1979.6,
+      "value": 5.04806571667
+    },
+    {
+      "year": 1982.3,
+      "value": 6.09756235221
+    },
+    {
+      "year": 1985.9,
+      "value": 16.1076153462
+    },
+    {
+      "year": 1986.2,
+      "value": 16.1076153462
+    },
+    {
+      "year": 1988.7,
+      "value": 40.3151936286
+    },
+    {
+      "year": 1989.5,
+      "value": 24.8045441431
+    },
+    {
+      "year": 1990.6,
+      "value": 33.3762469429
+    },
+    {
+      "year": 1992.4,
+      "value": 65.5248823737
+    },
+    {
+      "year": 1992.7,
+      "value": 60.4296390238
+    },
+    {
+      "year": 1992.7,
+      "value": 100.903504484
+    },
+    {
+      "year": 1993.0,
+      "value": 198.095677855
+    },
+    {
+      "year": 1993.4,
+      "value": 67.3170382414
+    },
+    {
+      "year": 1993.4,
+      "value": 40.3151936286
+    },
+    {
+      "year": 1994.7,
+      "value": 151.247254531
+    },
+    {
+      "year": 1994.7,
+      "value": 296.93148482
+    },
+    {
+      "year": 1995.4,
+      "value": 296.93148482
+    },
+    {
+      "year": 1995.7,
+      "value": 90.5797775943
+    },
+    {
+      "year": 1996.1,
+      "value": 198.095677855
+    },
+    {
+      "year": 1996.3,
+      "value": 198.095677855
+    },
+    {
+      "year": 1996.4,
+      "value": 90.5797775943
+    },
+    {
+      "year": 1996.8,
+      "value": 509.367521678
+    },
+    {
+      "year": 1997.4,
+      "value": 252.547893258
+    },
+    {
+      "year": 1997.5,
+      "value": 537.611747456
+    },
+    {
+      "year": 1997.5,
+      "value": 232.909659246
+    },
+    {
+      "year": 1997.6,
+      "value": 296.93148482
+    },
+    {
+      "year": 1998.8,
+      "value": 495.806824168
+    },
+    {
+      "year": 1999.1,
+      "value": 296.93148482
+    },
+    {
+      "year": 1999.2,
+      "value": 399.542055895
+    },
+    {
+      "year": 1999.5,
+      "value": 457.252669897
+    },
+    {
+      "year": 1999.5,
+      "value": 509.367521678
+    },
+    {
+      "year": 2000.2,
+      "value": 743.179548784
+    },
+    {
+      "year": 2000.7,
+      "value": 1000.0
+    },
+    {
+      "year": 2001.1,
+      "value": 897.687132447
+    },
+    {
+      "year": 2001.2,
+      "value": 2016.91455473
+    },
+    {
+      "year": 2001.7,
+      "value": 805.842187761
+    },
+    {
+      "year": 2001.8,
+      "value": 1420.18116969
+    },
+    {
+      "year": 2002.4,
+      "value": 2246.79009181
+    },
+    {
+      "year": 2002.8,
+      "value": 1810.55824303
+    },
+    {
+      "year": 2002.9,
+      "value": 1000.0
+    },
+    {
+      "year": 2003.4,
+      "value": 1175.74326592
+    },
+    {
+      "year": 2003.5,
+      "value": 2186.97465501
+    },
+    {
+      "year": 2003.6,
+      "value": 1810.55824303
+    },
+    {
+      "year": 2004.8,
+      "value": 2641.64832039
+    },
+    {
+      "year": 2004.8,
+      "value": 1910.95297497
+    },
+    {
+      "year": 2004.9,
+      "value": 3651.74127255
+    },
+    {
+      "year": 2005.7,
+      "value": 3190.84898063
+    },
+    {
+      "year": 2005.9,
+      "value": 2788.12666541
+    },
+    {
+      "year": 2006.0,
+      "value": 1207.90074743
+    },
+    {
+      "year": 2006.0,
+      "value": 2246.79009181
+    },
+    {
+      "year": 2006.9,
+      "value": 3651.74127255
+    },
+    {
+      "year": 2006.9,
+      "value": 2641.64832039
+    },
+    {
+      "year": 2007.0,
+      "value": 2713.89943121
+    },
+    {
+      "year": 2007.1,
+      "value": 2308.24152676
+    },
+    {
+      "year": 2007.6,
+      "value": 2942.72717621
+    },
+    {
+      "year": 2007.7,
+      "value": 4655.52593116
+    },
+    {
+      "year": 2007.7,
+      "value": 4067.94432108
+    },
+    {
+      "year": 2007.8,
+      "value": 2016.91455473
+    },
+    {
+      "year": 2008.0,
+      "value": 1420.18116969
+    },
+    {
+      "year": 2008.2,
+      "value": 2016.91455473
+    },
+    {
+      "year": 2008.2,
+      "value": 2308.24152676
+    },
+    {
+      "year": 2008.5,
+      "value": 3023.21302502
+    },
+    {
+      "year": 2009.2,
+      "value": 2502.86543117
+    },
+    {
+      "year": 2009.3,
+      "value": 3278.12115139
+    },
+    {
+      "year": 2009.4,
+      "value": 2641.64832039
+    },
+    {
+      "year": 2009.7,
+      "value": 2641.64832039
+    },
+    {
+      "year": 2009.7,
+      "value": 3278.12115139
+    },
+    {
+      "year": 2010.2,
+      "value": 2308.24152676
+    },
+    {
+      "year": 2011.2,
+      "value": 3470.0
+    },
+    {
+      "year": 2011.3,
+      "value": 2400.0
+    },
+    {
+      "year": 2011.9,
+      "value": 3000.0
+    },
+    {
+      "year": 2012.4,
+      "value": 3100.0
+    },
+    {
+      "year": 2012.4,
+      "value": 2900.0
+    },
+    {
+      "year": 2012.7,
+      "value": 3700.0
+    },
+    {
+      "year": 2012.9,
+      "value": 2500.0
+    },
+    {
+      "year": 2013.4,
+      "value": 1200.0
+    },
+    {
+      "year": 2013.8,
+      "value": 2700.0
+    },
+    {
+      "year": 2014.2,
+      "value": 2800.0
+    },
+    {
+      "year": 2014.5,
+      "value": 3700.0
+    },
+    {
+      "year": 2014.8,
+      "value": 3200.0
+    },
+    {
+      "year": 2014.8,
+      "value": 2600.0
+    },
+    {
+      "year": 2014.8,
+      "value": 2300.0
+    },
+    {
+      "year": 2016.3,
+      "value": 2200.0
+    },
+    {
+      "year": 2016.5,
+      "value": 1500.0
+    },
+    {
+      "year": 2016.7,
+      "value": 4000.0
+    },
+    {
+      "year": 2017.5,
+      "value": 2200.0
+    },
+    {
+      "year": 2017.6,
+      "value": 2100.0
+    },
+    {
+      "year": 2017.6,
+      "value": 2500.0
+    },
+    {
+      "year": 2018.4,
+      "value": 3400.0
+    },
+    {
+      "year": 2018.5,
+      "value": 1200.0
+    },
+    {
+      "year": 2019.3,
+      "value": 2700.0
+    },
+    {
+      "year": 2019.8,
+      "value": 2250.0
+    },
+    {
+      "year": 2020.1,
+      "value": 2900.0
+    },
+    {
+      "year": 2020.2,
+      "value": 2700.0
+    },
+    {
+      "year": 2020.9,
+      "value": 3200.0
+    },
+    {
+      "year": 2021.3,
+      "value": 2300.0
+    },
+    {
+      "year": 2021.8,
+      "value": 3200.0
+    },
+    {
+      "year": 2021.9,
+      "value": 1000.0
+    },
+    {
+      "year": 2021.9,
+      "value": 2600.0
     }
   ],
   "coreCount": [
